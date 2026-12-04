@@ -1,8 +1,7 @@
-# Festa do Michael Jackson · Ingressos
+# Repositório aposentado
 
-Página de ingressos (link na bio do @festadomichael): https://michael.gnarlyeventos.com.br/
+Esta página mudou para o repositório [gnarly-eventos/site](https://github.com/gnarly-eventos/site), em https://gnarlyeventos.com.br.
 
-- `eventos.json`: gerado sozinho pelo robô (de hora em hora) a partir da conta 1 do Sympla. Não editar.
-- `ajustes.json`: editar à mão para marcar `"selo": "esgotado"` ou `"ultimos"`, trocar o `"titulo"` ou `"ocultar": true` um evento (pelo id, ex.: `s373835`).
-- Para atualizar na hora: aba Actions → "Publicar página" → Run workflow.
-- O token do Sympla fica em Settings → Secrets → `SYMPLA_TOKEN_1`. Nunca colocar token nos arquivos.
+O endereço antigo redireciona para o novo pelo Cloudflare. O robô que lia o Sympla aqui foi desligado em 04/12/2026; os arquivos ficam só como cópia antiga.
+
+Pode ser arquivado ou apagado em Settings.
